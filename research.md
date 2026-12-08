@@ -36,6 +36,7 @@ We highly value interdisciplinary perspectives, open science and reproducibility
 
 Below are descriptions of core research areas and some representative publications. A full list of publications can be found [here](https://cogsciprag.github.io/home/publications).
 
-Feel free to get in touch with us if you are interested in collaborating on any of these topics!
+Feel free to get in touch with us if you are interested in collaborating on any of these topics! If you are interested in writing a thesis with us, please scan the topics, the papers linked on this website and the websites of the lab-members. 
+
 <br />
 <br />
